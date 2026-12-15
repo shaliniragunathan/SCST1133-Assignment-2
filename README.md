@@ -15,4 +15,4 @@ Log activity
 | 9  |14/12/2026|Alia, Haziq, Shalini|Compiled in-text citations and reference list in Harvard (UTM) format|SCST1133 Harvard (UTM) referencing guide, cited sources|Report page 3, section 6|
 | 10 |15/12/2026|Alia, Haziq, Shalini|Formatted report (justified alignment, page numbers, maximum 3 pages) and exported PDF|SCST1133 format and academic integrity checklist|Final report PDF|
 | 11 |15/12/2026|Shalini|Completed log activity table recording searches, prompts, member tasks, and GitHub work|SCST1133 Assignment 2 log requirements|Completed log activity|
-| 12 |      |        |Finishing the final detail and submitted to submission section in the course website|SCST1133 submission instructions|Submission Page|
+| 12 |16/12/2026|Shalini|Finishing the final detail and submitted to submission section in the course website|SCST1133 submission instructions|Submission Page|
